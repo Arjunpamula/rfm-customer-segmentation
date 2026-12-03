@@ -1,6 +1,7 @@
 # Customer Segmentation and RFM Analysis: Where Should Retention Budget Go?
 
 **Tools:** Python (pandas) · Power BI · DAX
+
 **Dataset:** UCI Online Retail II (UK online wholesaler, Dec 2009 to Dec 2011)
 
 ---
